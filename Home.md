@@ -16,5 +16,6 @@
 
 ![image](https://github.com/ddeepika42/CYBERLAB_6/assets/59677495/eaed0766-ab5c-41f0-8f0a-2669a2e29c14)
 
+### Take any Windows 10 VM and exploit any 2 existing vulnerabilities in it using the given tool. 
 
 
