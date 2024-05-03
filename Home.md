@@ -50,3 +50,6 @@
 
 - run the port and we'll get access to the victim windows
 
+![image](https://github.com/ddeepika42/CYBERLAB_6/assets/59677495/ca3b51f1-d5e6-445b-ae96-80c0cee0bc59)
+
+
